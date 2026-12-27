@@ -1,6 +1,6 @@
 # Azul Profundo for Obsidian
 
-A deep blue, minimalist dark theme for Obsidian. "Azul Profundo" means "Deep Blue" in Portuguese.
+A minimalist dark theme in deep blue for Obsidian. "Azul Profundo" means "Deep Blue" in Portuguese.
 
 Made by [Caetano Facco da Rosa](https://caetanofacco.com). Also available for Firefox, Thunderbird and VS Code in the [azul-profundo](https://github.com/caetanofacco/azul-profundo) repository.
 
